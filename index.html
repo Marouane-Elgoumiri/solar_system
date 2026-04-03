@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solar System 3D</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div id="canvas-container"></div>
+
+  <nav id="planet-nav"></nav>
+
+  <div id="region-selector"></div>
+
+  <div id="info-panel" class="hidden">
+    <button id="close-panel" class="close-btn">&times;</button>
+    <h2 id="info-name"></h2>
+    <p id="info-type" class="info-type"></p>
+    <div id="info-details"></div>
+    <p id="info-description"></p>
+  </div>
+
+  <div id="controls">
+    <button id="play-pause" class="ctrl-btn">⏸</button>
+    <div class="speed-control">
+      <label for="speed-slider">Speed</label>
+      <input type="range" id="speed-slider" min="0" max="100" value="20" />
+      <span id="speed-value">1x</span>
+    </div>
+    <div class="sim-date">
+      <span id="sim-date"></span>
+    </div>
+  </div>
+
+  <div id="loading">Loading Solar System...</div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
